@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-thumbapi",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n community node for ThumbAPI — generate platform-ready YouTube, Instagram, X, blog, and LinkedIn thumbnails from a title in a single API call.",
 	"license": "MIT",
 	"homepage": "https://thumbapi.dev",
