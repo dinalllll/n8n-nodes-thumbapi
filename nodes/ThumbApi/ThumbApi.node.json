@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-thumbapi.thumbApi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing", "Productivity", "Developer Tools"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://thumbapi.dev/docs/authentication"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://thumbapi.dev/docs/endpoints/generate"
+			}
+		]
+	}
+}
