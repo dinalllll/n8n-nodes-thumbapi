@@ -139,12 +139,18 @@ export class ThumbApi implements INodeType {
 					image: string;
 					format: string;
 					outputFormat: string;
+					// Added by the API on success. imageUrl is only present when the
+					// generation was archived to the CDN, so both stay optional.
+					generationId?: string;
+					imageUrl?: string;
 				};
 
 				const item: INodeExecutionData = {
 					json: {
 						format: response.format,
 						outputFormat: response.outputFormat,
+						...(response.generationId ? { generationId: response.generationId } : {}),
+						...(response.imageUrl ? { imageUrl: response.imageUrl } : {}),
 						...(putBinary ? {} : { image: response.image }),
 					},
 					pairedItem: { item: i },

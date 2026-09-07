@@ -30,7 +30,7 @@ export class ThumbApiApi implements ICredentialType {
 			typeOptions: { password: true },
 			default: '',
 			required: true,
-			placeholder: 'tb_live_...',
+			placeholder: 'yt_...',
 			description:
 				'Tip: use "thumbapi_test" to verify the connection without burning credits — it returns a static placeholder image.',
 		},
