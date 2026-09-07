@@ -197,6 +197,7 @@ The node uses n8n's declarative routing style and has no native modules, so it i
 
 | Version | Notes |
 |---|---|
+| **0.1.3** | `imageUrl` and `generationId` passed through to the output; documentation with screenshots and an importable example workflow; corrected API key prefix |
 | **0.1.2** | Publish config — public access and npm provenance |
 | **0.1.1** | First public release on npm |
 | **0.1.0** | Initial build — Thumbnail → Generate, API key credential, binary output |
