@@ -2,7 +2,7 @@
 	"node": "n8n-nodes-thumbapi.thumbApi",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
-	"categories": ["Marketing", "Productivity", "Developer Tools"],
+	"categories": ["Marketing & Content", "Productivity", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{

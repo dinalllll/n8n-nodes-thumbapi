@@ -14,9 +14,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 		required: true,
 		description: 'The title to generate a thumbnail for (max 200 characters)',
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'title' },
-		},
 	},
 	{
 		displayName: 'Format',
@@ -33,9 +30,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 			{ name: 'YouTube (1280×720)', value: 'youtube' },
 		],
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'format' },
-		},
 	},
 	{
 		displayName: 'Category',
@@ -60,9 +54,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 			{ name: 'Travel', value: 'travel' },
 		],
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'category' },
-		},
 	},
 	{
 		displayName: 'Model (Quality)',
@@ -75,9 +66,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 			{ name: 'HD — 2K (Pro+)', value: 'hd' },
 		],
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'model' },
-		},
 	},
 	{
 		displayName: 'Output Format',
@@ -89,9 +77,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 			{ name: 'PNG (Lossless)', value: 'png' },
 		],
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'outputFormat' },
-		},
 	},
 	{
 		displayName: 'Use Saved Photo',
@@ -101,9 +86,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 		description:
 			'Whether to include your saved Personal Photo as the main subject. +2 credits.',
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'usePhoto' },
-		},
 	},
 	{
 		displayName:
@@ -126,9 +108,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 		description:
 			'Whether to overlay your saved brand Logo in the corner. +2 credits.',
 		displayOptions: { show: showOnly },
-		routing: {
-			send: { type: 'body', property: 'useLogo' },
-		},
 	},
 	{
 		displayName:
@@ -152,13 +131,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 		description:
 			'Optional. ID of a saved reference dataset (1–6 style images) to clone its visual style. The set\'s stored format wins — Format above is ignored when this is set. +2 credits. Pro/Business plans only.',
 		displayOptions: { show: showOnly },
-		routing: {
-			send: {
-				type: 'body',
-				property: 'customAssetsId',
-				value: '={{$value || undefined}}',
-			},
-		},
 	},
 	{
 		displayName:
@@ -186,13 +158,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 				placeholder: 'data:image/jpeg;base64,/9j/4AAQ...',
 				description:
 					'Override the saved Personal Photo with an inline base64 data URI. Max 2MB. Requires Use Saved Photo to be enabled.',
-				routing: {
-					send: {
-						type: 'body',
-						property: 'photoImage',
-						value: '={{$value || undefined}}',
-					},
-				},
 			},
 			{
 				displayName: 'Inline Logo (Base64)',
@@ -202,13 +167,6 @@ export const thumbnailGenerateDescription: INodeProperties[] = [
 				placeholder: 'data:image/png;base64,iVBORw0KGgo...',
 				description:
 					'Override the saved Logo with an inline base64 data URI. Max 1MB. Requires Use Saved Logo to be enabled.',
-				routing: {
-					send: {
-						type: 'body',
-						property: 'logoImage',
-						value: '={{$value || undefined}}',
-					},
-				},
 			},
 		],
 	},

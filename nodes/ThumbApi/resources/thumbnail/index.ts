@@ -16,12 +16,6 @@ export const thumbnailDescription: INodeProperties[] = [
 				value: 'generate',
 				action: 'Generate a thumbnail',
 				description: 'Generate a thumbnail from a title',
-				routing: {
-					request: {
-						method: 'POST',
-						url: '/v1/generate',
-					},
-				},
 			},
 		],
 		default: 'generate',

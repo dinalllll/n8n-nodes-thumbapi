@@ -36,13 +36,6 @@ export class ThumbApi implements INodeType {
 				},
 			},
 		],
-		requestDefaults: {
-			baseURL: 'https://api.thumbapi.dev',
-			headers: {
-				'Content-Type': 'application/json',
-				Accept: 'application/json',
-			},
-		},
 		properties: [
 			{
 				displayName: 'Use Public Test Key',
